@@ -34,7 +34,7 @@ At **E.ON Next** I managed and validated **1.2M+ customer billing and meter reco
 
 2. ⚡ **[Smart Meter Energy Analytics & Forecasting](https://github.com/Kennyg-w/smart-meter-energy-analytics-forecasting)** *(personal project)*: **1.2M+ rows** of London smart meter data with DuckDB SQL. XGBoost gave a **40% improvement** over a linear baseline, with Prophet forecasting and a 24-hour rolling anomaly alert.
 
-3. 🏗️ **[Infrastructure & Heavy Engineering Analytics](https://github.com/Kennyg-w/infrastructure-heavy-engineering-analytics)**: EVM (SPI/CPI) on **1,300+ tasks**. Detected a **60.1-day optimism bias** and forecast durations with Random Forest (**MAE 29.79 days**).
+3. 🏗️ **[Infrastructure & Heavy Engineering Analytics](https://github.com/Kennyg-w/infrastructure-heavy-engineering-analytics)**: schedule and cost ratios on **1,300 tasks** with simulated outcomes, plus duration forecasting. The README explains a column selection error in the original model and compares it with simpler methods.
 
 4. 📊 **[Energy Policy A/B Test](https://github.com/Kennyg-w/energy-policy-ab-test-inferential-statistics)**: control/treatment test on **2,000 users**. **p = 0.0021**, showing a **4.33% reduction** in peak-hour energy use.
 
@@ -46,7 +46,7 @@ At **E.ON Next** I managed and validated **1.2M+ customer billing and meter reco
 
 8. 🏠 **[California Housing: Cleaning & EDA](https://github.com/Kennyg-w/california-housing-cleaning-eda)**: **20,640 districts**. Imputed **207** missing values, flagged **965** price-capped records and found median income (**r ≈ 0.69**) as the main price driver.
 
-9. 🏗️ **[Infrastructure Analytics: Full-Stack Rebuild](https://github.com/Kennyg-w/construction-predictive-analytics)**: the same pipeline rebuilt across **Python, SQLite, Excel and Power BI**, with 5 SQL queries, an EVM dashboard view and an interactive Power BI report.
+9. 🏗️ **[Construction Predictive Analytics](https://github.com/Kennyg-w/construction-predictive-analytics)**: planned and simulated durations compared by risk level on the same dataset in **Python**, with the forecasting error documented in the README.
 
 10. ⚽ **[EPL Match Win Prediction System](https://github.com/Kennyg-w/epl-match-win-prediction-system)**: HistGradientBoosting with **TimeSeriesSplit** and GridSearchCV, calibrated probabilities, a Streamlit app and a betting-strategy backtest.
 
